@@ -1,54 +1,29 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00d4ff&height=120&section=header&text=Ciao,%20sono%20Dragox&fontSize=50&fontColor=ffffff&animation=twinkling" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=00d4ff&height=120&section=header&text=Hello,%20I'm%20Dragox&fontSize=50&fontColor=ffffff&animation=twinkling" width="100%" />
 
-<img src="https://github.com/realdragox/realdragox/raw/main/1000667539.jpg" width="100%" style="border-radius: 10px; border: 2px solid #00d4ff;" alt="Dragox Banner" />
+<img src="https://github.com/realdragox/realdragox/raw/main/dragox.png" width="100%" style="border-radius: 10px; border: 2px solid #00d4ff; box-shadow: 0 0 15px #00d4ff;" alt="Dragox Banner" />
 
 <br>
 
 ### 🌌 "Coding through the stardust" 🌌
-*Sviluppatore Appassionato | Tech Explorer | Open Source Enthusiast*
+*Passionate Developer | Tech Explorer | Open Source Enthusiast*
 
 ---
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=2&width=100%" />
 </div>
 
-## <img src="https://img.icons8.com/neon/96/000000/rocket.png" width="35"/> About Me / Su di me
+## <img src="https://img.icons8.com/neon/96/000000/rocket.png" width="35"/> About Me
 
-<table align="center" border="0" style="width: 100%;">
-  <tr>
-    <td width="50%" valign="top" style="border-right: 1px solid #00d4ff; padding: 10px;">
-      
-<div align="left">
-<img src="https://img.icons8.com/neon/96/000000/it-flag.png" width="30"/> **Versione Italiana**
-<br><br>
-<img src="https://img.icons8.com/neon/96/000000/forward-arrow.png" width="20"/> Lavoro su progetti software innovativi.
-<br>
-<img src="https://img.icons8.com/neon/96/000000/forward-arrow.png" width="20"/> Studio sistemi complessi e automazione.
-<br>
-<img src="https://img.icons8.com/neon/96/000000/forward-arrow.png" width="20"/> Focus: **Python**, **Bash** e **Linux**.
-<br>
-<img src="https://img.icons8.com/neon/96/000000/forward-arrow.png" width="20"/> Il codice è la mia arte digitale.
+<div align="left" style="padding: 10px; border-left: 3px solid #00d4ff; background: rgba(0, 212, 255, 0.05);">
+
+- <img src="https://img.icons8.com/neon/96/000000/forward-arrow.png" width="20"/> Currently working on innovative software projects.
+- <img src="https://img.icons8.com/neon/96/000000/forward-arrow.png" width="20"/> Deepening my knowledge in complex systems and automation.
+- <img src="https://img.icons8.com/neon/96/000000/forward-arrow.png" width="20"/> Main Focus: **Python**, **Bash**, and **Linux**.
+- <img src="https://img.icons8.com/neon/96/000000/forward-arrow.png" width="20"/> I see code as a form of digital art.
+
 </div>
-
-    </td>
-    <td width="50%" valign="top" style="padding: 10px;">
-
-<div align="left">
-<img src="https://img.icons8.com/neon/96/000000/usa-flag.png" width="30"/> **English Version**
-<br><br>
-<img src="https://img.icons8.com/neon/96/000000/forward-arrow.png" width="20"/> Currently working on innovative software.
-<br>
-<img src="https://img.icons8.com/neon/96/000000/forward-arrow.png" width="20"/> Deepening systems and automation.
-<br>
-<img src="https://img.icons8.com/neon/96/000000/forward-arrow.png" width="20"/> Focus: **Python**, **Bash**, and **Linux**.
-<br>
-<img src="https://img.icons8.com/neon/96/000000/forward-arrow.png" width="20"/> Code is my digital art.
-</div>
-
-    </td>
-  </tr>
-</table>
 
 ---
 
@@ -74,9 +49,8 @@
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00d4ff&height=100&section=footer&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=00d4ff&height=100&section=footer&animation=fadeIn" width="100%" />
 
 </div>
 
-# realdragox
 # realdragox
